@@ -18615,15 +18615,14 @@
     "1424": {
       "id": 1424,
       "data": "2026-11-09",
-      "idade": 0,
+      "idade": 56,
       "atividades": [
         "Atendimento de Demanda Espontânea"
       ],
       "perfil": [
         "Mulher adulta"
       ],
-      "obs": "",
-      "nome": "MARIA LUCIA DOS ANJOS, 56-ORIENTO SOBRE ROTINAS E NORMAS DO HOSPITAL.",
+      "obs": "Maria Lúcia",
       "criado": "2026-11-10T10:02:32.024Z"
     },
     "1425": {
@@ -20046,5 +20045,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-11-30T12:12:39.220Z"
+  "savedAt": "2026-11-30T12:23:28.337Z"
 }
