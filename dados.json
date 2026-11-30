@@ -20169,10 +20169,9 @@
         "Atendimento de Demanda Espontânea"
       ],
       "perfil": [
-        "Homem adulto"
+        "Mulher adulta"
       ],
-      "obs": "",
-      "nome": "SINARIA",
+      "obs": "Sinaria",
       "criado": "2026-11-30T21:51:47.301Z"
     },
     "1543": {
@@ -20333,5 +20332,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-11-30T21:52:03.417Z"
+  "savedAt": "2026-11-30T21:52:12.855Z"
 }
