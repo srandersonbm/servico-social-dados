@@ -20619,19 +20619,6 @@
       "obs": "Cleane",
       "criado": "2026-12-06T14:36:09.851Z"
     },
-    "1576": {
-      "id": 1576,
-      "data": "2026-12-06",
-      "idade": 31,
-      "atividades": [
-        "Contatos Institucionais/Familiares"
-      ],
-      "perfil": [
-        "Mulher adulta"
-      ],
-      "obs": "Daniela",
-      "criado": "2026-12-06T18:48:41.774Z"
-    },
     "1577": {
       "id": 1577,
       "data": "2026-12-06",
@@ -20810,5 +20797,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-06T18:51:51.608Z"
+  "savedAt": "2026-12-06T18:56:55.806Z"
 }
