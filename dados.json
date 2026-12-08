@@ -20848,13 +20848,12 @@
       "data": "2026-12-06",
       "idade": 76,
       "atividades": [
-        "Entrevista Social de 1ª vez/Admissão"
+        "Visita Social Beira Leito"
       ],
       "perfil": [
         "Pessoa Idosa mulher"
       ],
-      "obs": "",
-      "nome": "Maria",
+      "obs": "Maria jose",
       "criado": "2026-12-08T14:31:05.798Z"
     },
     "1595": {
@@ -20915,5 +20914,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-08T14:31:47.583Z"
+  "savedAt": "2026-12-08T14:32:13.727Z"
 }
