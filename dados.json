@@ -20921,34 +20921,6 @@
       "obs": "Wanderson",
       "criado": "2026-12-08T14:33:57.744Z"
     },
-    "1601": {
-      "id": 1601,
-      "data": "2026-12-06",
-      "idade": 28,
-      "atividades": [
-        "Atendimento de Demanda Espontânea"
-      ],
-      "perfil": [
-        "Mulher adulta"
-      ],
-      "obs": "",
-      "nome": "Maria",
-      "criado": "2026-12-08T14:41:14.889Z"
-    },
-    "1602": {
-      "id": 1602,
-      "data": "2026-12-06",
-      "idade": 70,
-      "atividades": [
-        "Atendimento de Demanda Espontânea"
-      ],
-      "perfil": [
-        "Pessoa Idosa homem"
-      ],
-      "obs": "",
-      "nome": "Vera",
-      "criado": "2026-12-08T14:41:14.889Z"
-    },
     "1603": {
       "id": 1603,
       "data": "2026-12-06",
@@ -21268,5 +21240,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-08T14:47:16.680Z"
+  "savedAt": "2026-12-08T14:47:26.831Z"
 }
