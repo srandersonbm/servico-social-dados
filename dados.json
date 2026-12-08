@@ -20890,13 +20890,12 @@
       "data": "2026-12-06",
       "idade": 77,
       "atividades": [
-        "Entrevista Social de 1ª vez/Admissão"
+        "Visita Social Beira Leito"
       ],
       "perfil": [
-        "Pessoa Idosa homem"
+        "Pessoa Idosa mulher"
       ],
-      "obs": "",
-      "nome": "Dulcinéia",
+      "obs": "Dulcinéia",
       "criado": "2026-12-08T14:31:05.798Z"
     }
   },
@@ -20917,5 +20916,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-08T14:31:07.304Z"
+  "savedAt": "2026-12-08T14:31:33.118Z"
 }
