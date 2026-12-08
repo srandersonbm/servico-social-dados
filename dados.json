@@ -20921,20 +20921,6 @@
       "obs": "Wanderson",
       "criado": "2026-12-08T14:33:57.744Z"
     },
-    "1600": {
-      "id": 1600,
-      "data": "2026-12-06",
-      "idade": 54,
-      "atividades": [
-        "Atendimento de Demanda Espontânea"
-      ],
-      "perfil": [
-        "Homem adulto"
-      ],
-      "obs": "",
-      "nome": "Edivan",
-      "criado": "2026-12-08T14:41:14.889Z"
-    },
     "1601": {
       "id": 1601,
       "data": "2026-12-06",
@@ -21282,5 +21268,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-08T14:44:02.636Z"
+  "savedAt": "2026-12-08T14:47:16.680Z"
 }
