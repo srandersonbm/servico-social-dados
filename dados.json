@@ -22395,10 +22395,9 @@
         "Visita Social Beira Leito"
       ],
       "perfil": [
-        "Pessoa Idosa homem"
+        "Pessoa Idosa mulher"
       ],
-      "obs": "",
-      "nome": "Andrelina",
+      "obs": "Andrelina",
       "criado": "2026-12-15T21:32:15.571Z"
     },
     "1713": {
@@ -22741,5 +22740,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-15T21:35:19.282Z"
+  "savedAt": "2026-12-15T21:35:42.177Z"
 }
