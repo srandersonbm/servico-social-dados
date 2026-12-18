@@ -22876,6 +22876,19 @@
       ],
       "obs": "Thaynara declaração",
       "criado": "2026-12-18T17:53:57.641Z"
+    },
+    "1752": {
+      "id": 1752,
+      "data": "2026-12-18",
+      "idade": 40,
+      "atividades": [
+        "Contatos Institucionais/Familiares"
+      ],
+      "perfil": [
+        "Homem adulto"
+      ],
+      "obs": "Ambulância do estreito Wanderson",
+      "criado": "2026-12-18T18:02:15.516Z"
     }
   },
   "istDB": {},
@@ -22895,5 +22908,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-18T17:53:59.156Z"
+  "savedAt": "2026-12-18T18:02:17.036Z"
 }
