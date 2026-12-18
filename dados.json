@@ -22889,6 +22889,19 @@
       ],
       "obs": "Ambulância do estreito Wanderson",
       "criado": "2026-12-18T18:02:15.516Z"
+    },
+    "1753": {
+      "id": 1753,
+      "data": "2026-12-18",
+      "idade": 38,
+      "atividades": [
+        "Contatos Institucionais/Familiares"
+      ],
+      "perfil": [
+        "Homem adulto"
+      ],
+      "obs": "Denise",
+      "criado": "2026-12-18T19:44:26.506Z"
     }
   },
   "istDB": {},
@@ -22908,5 +22921,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-18T18:02:17.036Z"
+  "savedAt": "2026-12-18T19:44:28.018Z"
 }
