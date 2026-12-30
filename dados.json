@@ -24209,10 +24209,9 @@
         "Visita Social Beira Leito"
       ],
       "perfil": [
-        "Pessoa Idosa homem"
+        "Pessoa Idosa mulher"
       ],
-      "obs": "",
-      "nome": "Tereza Dias dos Santos Silva",
+      "obs": "Tereza",
       "criado": "2026-12-30T22:00:08.073Z"
     },
     "1853": {
@@ -24471,5 +24470,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-30T22:03:36.454Z"
+  "savedAt": "2026-12-30T22:03:50.366Z"
 }
