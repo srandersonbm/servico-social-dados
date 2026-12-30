@@ -24002,20 +24002,6 @@
       "nome": "Monica",
       "criado": "2026-12-30T11:11:36.639Z"
     },
-    "1836": {
-      "id": 1836,
-      "data": "2026-12-29",
-      "idade": 75,
-      "atividades": [
-        "Visita Social Beira Leito"
-      ],
-      "perfil": [
-        "Pessoa Idosa homem"
-      ],
-      "obs": "",
-      "nome": "Raimundo Marques de Abreu",
-      "criado": "2026-12-30T11:14:43.574Z"
-    },
     "1837": {
       "id": 1837,
       "data": "2026-12-29",
@@ -24103,5 +24089,5 @@
     }
   },
   "encRec": {},
-  "savedAt": "2026-12-30T11:19:17.973Z"
+  "savedAt": "2026-12-30T11:24:44.222Z"
 }
